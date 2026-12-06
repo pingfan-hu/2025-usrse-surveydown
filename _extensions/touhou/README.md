@@ -8,7 +8,7 @@ Copy this folder into the project's `_extensions/` directory:
 
 ```bash
 mkdir -p _extensions
-cp -R ~/Documents/GitHub/personal/quarto-ext/touhou _extensions/
+cp -R ~/Documents/personal/scripts/quarto-ext/touhou _extensions/
 ```
 
 Then in `_quarto.yml` (or a document's front matter):
